@@ -118,6 +118,9 @@
     }
   },
   "ext": {
+    "nsfw": {
+      "reason": "本作含成人内容。完整版 CG 包含裸露画面，需通过导入器插件补全；基础版不含成人图片。"
+    },
     "enableAstroBoxCreatorFeatures": true,
     "bundledResources": {
       "required": [
