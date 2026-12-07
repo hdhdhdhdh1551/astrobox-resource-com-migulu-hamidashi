@@ -1,1 +1,133 @@
-{"item":{"id":"com.migulu.hamidashi","restype":"quick_app","name":"常轨脱离","description":"资源简介：\n《常轨脱离Creative》完整移植版\n✨ 移植特性\n• 📖 完整剧本收录，CG 通过导入器插件补全，装完导入器全 CG 都能看\n• 💾 存档 / 读档 / 流程图，断点续读、进度无忧\n• ⌨️ 打字机动画效果，沉浸式阅读体验\n• ▶️ 支持自动播放、快进，可调速度、解放双手\n• 👆 下滑打开菜单，长按 10 秒回标题\n• ⚙️ 多级设置：文字大小 / 亮度 / 对话框透明度自由调节\n✅ 使用方法\n• 先装基础版《常轨脱离Creative》，再去插件页安装常轨脱离导入器，打开导入器把 CG 导进基础版，就能看全 CG 了。\n《常轨脱离Creative》中文版，小米手环完整移植。本移植仅供个人学习交流。已适配机型：小米手环 9 Pro、圆表 466、胶囊 192、红米 Watch 6（一个包适配全部表型）。\n版权说明：\n原作《常轨脱离Creative》。本移植仅供个人学习交流，与 AstroBox、小米及其他设备厂商无关。\n免责声明：\n本资源为《常轨脱离Creative》的非官方移植版，仅供个人学习交流使用，不用于任何商业用途。原作版权归原作者所有。如相关权利人认为本项目中的某项内容侵犯其合法权益，请通过 QQ 群 590248751 联系作者。","preview":["media/39332.jpg","media/39334.jpg","media/39333.jpg","media/39335.jpg","media/39336.jpg","media/39339.jpg","media/39309.jpg"],"icon":"media/39300.png","cover":"media/39299.jpg","author":[{"name":"bandbbs_2198485","bindABAccount":true}]},"links":[{"title":"QQ群","url":"https://qun.qq.com/universal-share/share?ac=1&authKey=YxKJoAqkwcOYeoxiCl7q9Xnqu94BBs8HfDOkXFEJs5XbX2IYDfpRs9cHF1jYQPEF&busi_data=eyJncm91cENvZGUiOiI1OTAyNDg3NTEiLCJ0b2tlbiI6IkJyUTJIcnptTlo3WldJc2dSbERnU2k5aU95WnVyNEFnbEVzeDkwY0pGd2RTZThmL002cjVNWWtxcDY1dWpxblYiLCJ1aW4iOiIyNzM5MzM1NjA2In0%3D&data=1EvfxlYoG2W0a_Z3Vx2ediur9r_IRpZCZ0e3HdlUxdvVWOKSPg97pfMQsuLH5ELy7dVkes5r3M305nmjQ2MTPg&svctype=4&tempid=h5_group_info","icon":"chat"},{"title":"官网","url":"https://hdhdhdhdh1551.github.io/migulu-games/","icon":"globe"}],"downloads":{"xmrw5":{"version":"1.0.5","file_name":"downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk","versionCode":7},"xmrw5xring":{"version":"1.0.5","file_name":"downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk","versionCode":7},"xmrw6":{"version":"1.0.5","file_name":"downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk","versionCode":7},"xmb10":{"version":"1.0.5","file_name":"downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk","versionCode":7},"xmb10nfc":{"version":"1.0.5","file_name":"downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk","versionCode":7},"xmb10p":{"version":"1.0.5","file_name":"downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk","versionCode":7},"xmb11":{"version":"1.0.5","file_name":"downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk","versionCode":7},"xmws5":{"version":"1.0.5","file_name":"downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk","versionCode":7},"xmws541":{"version":"1.0.5","file_name":"downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk","versionCode":7},"xmws4":{"version":"1.0.5","file_name":"downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk","versionCode":7},"xmws441":{"version":"1.0.5","file_name":"downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk","versionCode":7},"xmws4xring":{"version":"1.0.5","file_name":"downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk","versionCode":7},"xmws3":{"version":"1.0.5","file_name":"downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk","versionCode":7},"xmb9p":{"version":"1.0.5","file_name":"downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk","versionCode":7},"xmb9":{"version":"1.0.5","file_name":"downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk","versionCode":7},"xmb11nfc":{"version":"1.0.5","file_name":"downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk","versionCode":7}},"ext":{"nsfw":{"reason":"本作含成人内容。完整版 CG 包含裸露画面，需通过导入器插件补全；基础版不含成人图片。"},"enableAstroBoxCreatorFeatures":true,"bundledResources":{"required":[{"type":"plugin","id":"常轨脱离导入器（无H版）"}]}}}
+{
+  "item": {
+    "id": "com.migulu.hamidashi",
+    "restype": "quick_app",
+    "name": "常轨脱离",
+    "description": "资源简介：\n《常轨脱离Creative》完整移植版\n✨ 移植特性\n• 📖 完整剧本收录，CG 通过导入器插件补全，装完导入器全 CG 都能看\n• 💾 存档 / 读档 / 流程图，断点续读、进度无忧\n• ⌨️ 打字机动画效果，沉浸式阅读体验\n• ▶️ 支持自动播放、快进，可调速度、解放双手\n• 👆 下滑打开菜单，长按 10 秒回标题\n• ⚙️ 多级设置：文字大小 / 亮度 / 对话框透明度自由调节\n✅ 使用方法\n• 先装基础版《常轨脱离Creative》，再去插件页安装常轨脱离导入器，打开导入器把 CG 导进基础版，就能看全 CG 了。\n《常轨脱离Creative》中文版，小米手环完整移植。本移植仅供个人学习交流。已适配机型：小米手环 9 Pro、圆表 466、胶囊 192、红米 Watch 6（一个包适配全部表型）。\n版权说明：\n原作《常轨脱离Creative》。本移植仅供个人学习交流，与 AstroBox、小米及其他设备厂商无关。\n免责声明：\n本资源为《常轨脱离Creative》的非官方移植版，仅供个人学习交流使用，不用于任何商业用途。原作版权归原作者所有。如相关权利人认为本项目中的某项内容侵犯其合法权益，请通过 QQ 群 590248751 联系作者。",
+    "preview": [
+      "media/39332.jpg",
+      "media/39334.jpg",
+      "media/39333.jpg",
+      "media/39335.jpg",
+      "media/39336.jpg",
+      "media/39339.jpg",
+      "media/39309.jpg"
+    ],
+    "icon": "media/39300.png",
+    "cover": "media/39299.jpg",
+    "author": [
+      {
+        "name": "bandbbs_2198485",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "QQ群",
+      "url": "https://qun.qq.com/universal-share/share?ac=1&authKey=YxKJoAqkwcOYeoxiCl7q9Xnqu94BBs8HfDOkXFEJs5XbX2IYDfpRs9cHF1jYQPEF&busi_data=eyJncm91cENvZGUiOiI1OTAyNDg3NTEiLCJ0b2tlbiI6IkJyUTJIcnptTlo3WldJc2dSbERnU2k5aU95WnVyNEFnbEVzeDkwY0pGd2RTZThmL002cjVNWWtxcDY1dWpxblYiLCJ1aW4iOiIyNzM5MzM1NjA2In0%3D&data=1EvfxlYoG2W0a_Z3Vx2ediur9r_IRpZCZ0e3HdlUxdvVWOKSPg97pfMQsuLH5ELy7dVkes5r3M305nmjQ2MTPg&svctype=4&tempid=h5_group_info",
+      "icon": "chat"
+    },
+    {
+      "title": "官网",
+      "url": "https://hdhdhdhdh1551.github.io/migulu-games/",
+      "icon": "globe"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk",
+      "versionCode": 7
+    },
+    "xmrw5xring": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk",
+      "versionCode": 7
+    },
+    "xmrw6": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk",
+      "versionCode": 7
+    },
+    "xmb10": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk",
+      "versionCode": 7
+    },
+    "xmb10nfc": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk",
+      "versionCode": 7
+    },
+    "xmb10p": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk",
+      "versionCode": 7
+    },
+    "xmb11": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk",
+      "versionCode": 7
+    },
+    "xmws5": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk",
+      "versionCode": 7
+    },
+    "xmws541": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk",
+      "versionCode": 7
+    },
+    "xmws4": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk",
+      "versionCode": 7
+    },
+    "xmws441": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk",
+      "versionCode": 7
+    },
+    "xmws4xring": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk",
+      "versionCode": 7
+    },
+    "xmws3": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk",
+      "versionCode": 7
+    },
+    "xmb9p": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk",
+      "versionCode": 7
+    },
+    "xmb9": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk",
+      "versionCode": 7
+    },
+    "xmb11nfc": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk",
+      "versionCode": 7
+    }
+  },
+  "ext": {
+    "nsfw": {
+      "reason": "本作含成人内容。完整版 CG 包含裸露画面，需通过导入器插件补全；基础版不含成人图片。"
+    },
+    "enableAstroBoxCreatorFeatures": true,
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "plugin",
+          "id": "常轨脱离导入器（无H版）"
+        }
+      ]
+    }
+  }
+}
