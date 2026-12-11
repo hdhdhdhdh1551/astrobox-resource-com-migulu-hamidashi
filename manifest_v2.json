@@ -40,90 +40,90 @@
     }
   ],
   "downloads": {
-    "xmb9p": {
-      "version": "1.0.5",
-      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code8-band.rpk",
-      "versionCode": 8
-    },
-    "xmb10p": {
-      "version": "1.0.5",
-      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code8-band.rpk",
-      "versionCode": 8
-    },
-    "xmws3": {
-      "version": "1.0.5",
-      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code8-round.rpk",
-      "versionCode": 8
-    },
-    "xmws4": {
-      "version": "1.0.5",
-      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code8-round.rpk",
-      "versionCode": 8
-    },
-    "xmws4xring": {
-      "version": "1.0.5",
-      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code8-round.rpk",
-      "versionCode": 8
-    },
-    "xmws441": {
-      "version": "1.0.5",
-      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code8-round.rpk",
-      "versionCode": 8
-    },
-    "xmws5": {
-      "version": "1.0.5",
-      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code8-round.rpk",
-      "versionCode": 8
-    },
-    "xmws541": {
-      "version": "1.0.5",
-      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code8-round.rpk",
-      "versionCode": 8
-    },
-    "xmb9": {
-      "version": "1.0.5",
-      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code8-capsule.rpk",
-      "versionCode": 8
-    },
-    "xmb10": {
-      "version": "1.0.5",
-      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code8-capsule.rpk",
-      "versionCode": 8
-    },
-    "xmb10nfc": {
-      "version": "1.0.5",
-      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code8-capsule.rpk",
-      "versionCode": 8
-    },
-    "xmb11": {
-      "version": "1.0.5",
-      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code8-capsule.rpk",
-      "versionCode": 8
-    },
-    "xmb11nfc": {
-      "version": "1.0.5",
-      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code8-capsule.rpk",
-      "versionCode": 8
-    },
     "xmrw5": {
       "version": "1.0.5",
-      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code8-rw6.rpk",
-      "versionCode": 8
+      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk",
+      "versionCode": 7
     },
     "xmrw5xring": {
       "version": "1.0.5",
-      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code8-rw6.rpk",
-      "versionCode": 8
+      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk",
+      "versionCode": 7
     },
     "xmrw6": {
       "version": "1.0.5",
-      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code8-rw6.rpk",
-      "versionCode": 8
+      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk",
+      "versionCode": 7
+    },
+    "xmb10": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk",
+      "versionCode": 7
+    },
+    "xmb10nfc": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk",
+      "versionCode": 7
+    },
+    "xmb10p": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk",
+      "versionCode": 7
+    },
+    "xmb11": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk",
+      "versionCode": 7
+    },
+    "xmws5": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk",
+      "versionCode": 7
+    },
+    "xmws541": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk",
+      "versionCode": 7
+    },
+    "xmws4": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk",
+      "versionCode": 7
+    },
+    "xmws441": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk",
+      "versionCode": 7
+    },
+    "xmws4xring": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk",
+      "versionCode": 7
+    },
+    "xmws3": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk",
+      "versionCode": 7
+    },
+    "xmb9p": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk",
+      "versionCode": 7
+    },
+    "xmb9": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk",
+      "versionCode": 7
+    },
+    "xmb11nfc": {
+      "version": "1.0.5",
+      "file_name": "downloads/com.migulu.hamidashi.release.1.0.5_code7.rpk",
+      "versionCode": 7
     }
   },
   "ext": {
     "nsfw": {
-      "reason": "本作含成人内容。完整版 CG 包含裸露画面，需通过导入器插件补全；基础版不含成人图片。"
+      "reason": "本作含成人向剧情文本与性暗示内容"
     },
     "enableAstroBoxCreatorFeatures": true,
     "bundledResources": {
