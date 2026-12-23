@@ -41,10 +41,14 @@
  ],
  "downloads": {
   "xmb9p": {
-   "version": "1.0.12",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.12_code15-band.rpk",
-   "versionCode": 15,
+   "version": "1.0.13",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.13_code16-band.rpk",
+   "versionCode": 16,
    "updatelogs": [
+    {
+     "version": "1.0.13",
+     "content": "使用 aiot release 正式发布命令重新导出 release 包体，入口 JS 已压缩（自有证书签名，logLevel 为 error），内容与上一版一致"
+    },
     {
      "version": "1.0.12",
      "content": "使用 aiot release 正式发布命令重新导出 release 包体（自有证书签名，logLevel 改为 error），内容与上一版一致"
@@ -56,10 +60,14 @@
    ]
   },
   "xmb10p": {
-   "version": "1.0.12",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.12_code15-band.rpk",
-   "versionCode": 15,
+   "version": "1.0.13",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.13_code16-band.rpk",
+   "versionCode": 16,
    "updatelogs": [
+    {
+     "version": "1.0.13",
+     "content": "使用 aiot release 正式发布命令重新导出 release 包体，入口 JS 已压缩（自有证书签名，logLevel 为 error），内容与上一版一致"
+    },
     {
      "version": "1.0.12",
      "content": "使用 aiot release 正式发布命令重新导出 release 包体（自有证书签名，logLevel 改为 error），内容与上一版一致"
@@ -71,10 +79,14 @@
    ]
   },
   "xmws3": {
-   "version": "1.0.12",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.12_code15-round.rpk",
-   "versionCode": 15,
+   "version": "1.0.13",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.13_code16-round.rpk",
+   "versionCode": 16,
    "updatelogs": [
+    {
+     "version": "1.0.13",
+     "content": "使用 aiot release 正式发布命令重新导出 release 包体，入口 JS 已压缩（自有证书签名，logLevel 为 error），内容与上一版一致"
+    },
     {
      "version": "1.0.12",
      "content": "使用 aiot release 正式发布命令重新导出 release 包体（自有证书签名，logLevel 改为 error），内容与上一版一致"
@@ -86,10 +98,14 @@
    ]
   },
   "xmws4": {
-   "version": "1.0.12",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.12_code15-round.rpk",
-   "versionCode": 15,
+   "version": "1.0.13",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.13_code16-round.rpk",
+   "versionCode": 16,
    "updatelogs": [
+    {
+     "version": "1.0.13",
+     "content": "使用 aiot release 正式发布命令重新导出 release 包体，入口 JS 已压缩（自有证书签名，logLevel 为 error），内容与上一版一致"
+    },
     {
      "version": "1.0.12",
      "content": "使用 aiot release 正式发布命令重新导出 release 包体（自有证书签名，logLevel 改为 error），内容与上一版一致"
@@ -101,10 +117,14 @@
    ]
   },
   "xmws4xring": {
-   "version": "1.0.12",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.12_code15-round.rpk",
-   "versionCode": 15,
+   "version": "1.0.13",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.13_code16-round.rpk",
+   "versionCode": 16,
    "updatelogs": [
+    {
+     "version": "1.0.13",
+     "content": "使用 aiot release 正式发布命令重新导出 release 包体，入口 JS 已压缩（自有证书签名，logLevel 为 error），内容与上一版一致"
+    },
     {
      "version": "1.0.12",
      "content": "使用 aiot release 正式发布命令重新导出 release 包体（自有证书签名，logLevel 改为 error），内容与上一版一致"
@@ -116,10 +136,14 @@
    ]
   },
   "xmws441": {
-   "version": "1.0.12",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.12_code15-round.rpk",
-   "versionCode": 15,
+   "version": "1.0.13",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.13_code16-round.rpk",
+   "versionCode": 16,
    "updatelogs": [
+    {
+     "version": "1.0.13",
+     "content": "使用 aiot release 正式发布命令重新导出 release 包体，入口 JS 已压缩（自有证书签名，logLevel 为 error），内容与上一版一致"
+    },
     {
      "version": "1.0.12",
      "content": "使用 aiot release 正式发布命令重新导出 release 包体（自有证书签名，logLevel 改为 error），内容与上一版一致"
@@ -131,10 +155,14 @@
    ]
   },
   "xmws5": {
-   "version": "1.0.12",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.12_code15-round.rpk",
-   "versionCode": 15,
+   "version": "1.0.13",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.13_code16-round.rpk",
+   "versionCode": 16,
    "updatelogs": [
+    {
+     "version": "1.0.13",
+     "content": "使用 aiot release 正式发布命令重新导出 release 包体，入口 JS 已压缩（自有证书签名，logLevel 为 error），内容与上一版一致"
+    },
     {
      "version": "1.0.12",
      "content": "使用 aiot release 正式发布命令重新导出 release 包体（自有证书签名，logLevel 改为 error），内容与上一版一致"
@@ -146,10 +174,14 @@
    ]
   },
   "xmws541": {
-   "version": "1.0.12",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.12_code15-round.rpk",
-   "versionCode": 15,
+   "version": "1.0.13",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.13_code16-round.rpk",
+   "versionCode": 16,
    "updatelogs": [
+    {
+     "version": "1.0.13",
+     "content": "使用 aiot release 正式发布命令重新导出 release 包体，入口 JS 已压缩（自有证书签名，logLevel 为 error），内容与上一版一致"
+    },
     {
      "version": "1.0.12",
      "content": "使用 aiot release 正式发布命令重新导出 release 包体（自有证书签名，logLevel 改为 error），内容与上一版一致"
@@ -161,10 +193,14 @@
    ]
   },
   "xmb9": {
-   "version": "1.0.12",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.12_code15-capsule.rpk",
-   "versionCode": 15,
+   "version": "1.0.13",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.13_code16-capsule.rpk",
+   "versionCode": 16,
    "updatelogs": [
+    {
+     "version": "1.0.13",
+     "content": "使用 aiot release 正式发布命令重新导出 release 包体，入口 JS 已压缩（自有证书签名，logLevel 为 error），内容与上一版一致"
+    },
     {
      "version": "1.0.12",
      "content": "使用 aiot release 正式发布命令重新导出 release 包体（自有证书签名，logLevel 改为 error），内容与上一版一致"
@@ -176,10 +212,14 @@
    ]
   },
   "xmb10": {
-   "version": "1.0.12",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.12_code15-capsule.rpk",
-   "versionCode": 15,
+   "version": "1.0.13",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.13_code16-capsule.rpk",
+   "versionCode": 16,
    "updatelogs": [
+    {
+     "version": "1.0.13",
+     "content": "使用 aiot release 正式发布命令重新导出 release 包体，入口 JS 已压缩（自有证书签名，logLevel 为 error），内容与上一版一致"
+    },
     {
      "version": "1.0.12",
      "content": "使用 aiot release 正式发布命令重新导出 release 包体（自有证书签名，logLevel 改为 error），内容与上一版一致"
@@ -191,10 +231,14 @@
    ]
   },
   "xmb10nfc": {
-   "version": "1.0.12",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.12_code15-capsule.rpk",
-   "versionCode": 15,
+   "version": "1.0.13",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.13_code16-capsule.rpk",
+   "versionCode": 16,
    "updatelogs": [
+    {
+     "version": "1.0.13",
+     "content": "使用 aiot release 正式发布命令重新导出 release 包体，入口 JS 已压缩（自有证书签名，logLevel 为 error），内容与上一版一致"
+    },
     {
      "version": "1.0.12",
      "content": "使用 aiot release 正式发布命令重新导出 release 包体（自有证书签名，logLevel 改为 error），内容与上一版一致"
@@ -206,10 +250,14 @@
    ]
   },
   "xmb11": {
-   "version": "1.0.12",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.12_code15-capsule.rpk",
-   "versionCode": 15,
+   "version": "1.0.13",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.13_code16-capsule.rpk",
+   "versionCode": 16,
    "updatelogs": [
+    {
+     "version": "1.0.13",
+     "content": "使用 aiot release 正式发布命令重新导出 release 包体，入口 JS 已压缩（自有证书签名，logLevel 为 error），内容与上一版一致"
+    },
     {
      "version": "1.0.12",
      "content": "使用 aiot release 正式发布命令重新导出 release 包体（自有证书签名，logLevel 改为 error），内容与上一版一致"
@@ -221,10 +269,14 @@
    ]
   },
   "xmb11nfc": {
-   "version": "1.0.12",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.12_code15-capsule.rpk",
-   "versionCode": 15,
+   "version": "1.0.13",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.13_code16-capsule.rpk",
+   "versionCode": 16,
    "updatelogs": [
+    {
+     "version": "1.0.13",
+     "content": "使用 aiot release 正式发布命令重新导出 release 包体，入口 JS 已压缩（自有证书签名，logLevel 为 error），内容与上一版一致"
+    },
     {
      "version": "1.0.12",
      "content": "使用 aiot release 正式发布命令重新导出 release 包体（自有证书签名，logLevel 改为 error），内容与上一版一致"
@@ -236,10 +288,14 @@
    ]
   },
   "xmrw5": {
-   "version": "1.0.12",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.12_code15-rw6.rpk",
-   "versionCode": 15,
+   "version": "1.0.13",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.13_code16-rw6.rpk",
+   "versionCode": 16,
    "updatelogs": [
+    {
+     "version": "1.0.13",
+     "content": "使用 aiot release 正式发布命令重新导出 release 包体，入口 JS 已压缩（自有证书签名，logLevel 为 error），内容与上一版一致"
+    },
     {
      "version": "1.0.12",
      "content": "使用 aiot release 正式发布命令重新导出 release 包体（自有证书签名，logLevel 改为 error），内容与上一版一致"
@@ -251,10 +307,14 @@
    ]
   },
   "xmrw5xring": {
-   "version": "1.0.12",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.12_code15-rw6.rpk",
-   "versionCode": 15,
+   "version": "1.0.13",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.13_code16-rw6.rpk",
+   "versionCode": 16,
    "updatelogs": [
+    {
+     "version": "1.0.13",
+     "content": "使用 aiot release 正式发布命令重新导出 release 包体，入口 JS 已压缩（自有证书签名，logLevel 为 error），内容与上一版一致"
+    },
     {
      "version": "1.0.12",
      "content": "使用 aiot release 正式发布命令重新导出 release 包体（自有证书签名，logLevel 改为 error），内容与上一版一致"
@@ -266,10 +326,14 @@
    ]
   },
   "xmrw6": {
-   "version": "1.0.12",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.12_code15-rw6.rpk",
-   "versionCode": 15,
+   "version": "1.0.13",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.13_code16-rw6.rpk",
+   "versionCode": 16,
    "updatelogs": [
+    {
+     "version": "1.0.13",
+     "content": "使用 aiot release 正式发布命令重新导出 release 包体，入口 JS 已压缩（自有证书签名，logLevel 为 error），内容与上一版一致"
+    },
     {
      "version": "1.0.12",
      "content": "使用 aiot release 正式发布命令重新导出 release 包体（自有证书签名，logLevel 改为 error），内容与上一版一致"
