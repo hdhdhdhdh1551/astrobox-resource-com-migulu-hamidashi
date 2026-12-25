@@ -41,10 +41,14 @@
  ],
  "downloads": {
   "xmb9p": {
-   "version": "1.0.18",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.18_code21-band.rpk",
-   "versionCode": 21,
+   "version": "1.0.19",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.19_code22-band.rpk",
+   "versionCode": 22,
    "updatelogs": [
+    {
+     "version": "1.0.19",
+     "content": "修复 H 场景剧情内不显示 CG 的问题，导入后剧情内可正常显示 CG"
+    },
     {
      "version": "1.0.18",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -68,10 +72,14 @@
    ]
   },
   "xmb10p": {
-   "version": "1.0.18",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.18_code21-band.rpk",
-   "versionCode": 21,
+   "version": "1.0.19",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.19_code22-band.rpk",
+   "versionCode": 22,
    "updatelogs": [
+    {
+     "version": "1.0.19",
+     "content": "修复 H 场景剧情内不显示 CG 的问题，导入后剧情内可正常显示 CG"
+    },
     {
      "version": "1.0.18",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -95,10 +103,14 @@
    ]
   },
   "xmws3": {
-   "version": "1.0.18",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.18_code21-round.rpk",
-   "versionCode": 21,
+   "version": "1.0.19",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.19_code22-round.rpk",
+   "versionCode": 22,
    "updatelogs": [
+    {
+     "version": "1.0.19",
+     "content": "修复 H 场景剧情内不显示 CG 的问题，导入后剧情内可正常显示 CG"
+    },
     {
      "version": "1.0.18",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -122,10 +134,14 @@
    ]
   },
   "xmws4": {
-   "version": "1.0.18",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.18_code21-round.rpk",
-   "versionCode": 21,
+   "version": "1.0.19",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.19_code22-round.rpk",
+   "versionCode": 22,
    "updatelogs": [
+    {
+     "version": "1.0.19",
+     "content": "修复 H 场景剧情内不显示 CG 的问题，导入后剧情内可正常显示 CG"
+    },
     {
      "version": "1.0.18",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -149,10 +165,14 @@
    ]
   },
   "xmws4xring": {
-   "version": "1.0.18",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.18_code21-round.rpk",
-   "versionCode": 21,
+   "version": "1.0.19",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.19_code22-round.rpk",
+   "versionCode": 22,
    "updatelogs": [
+    {
+     "version": "1.0.19",
+     "content": "修复 H 场景剧情内不显示 CG 的问题，导入后剧情内可正常显示 CG"
+    },
     {
      "version": "1.0.18",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -176,10 +196,14 @@
    ]
   },
   "xmws441": {
-   "version": "1.0.18",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.18_code21-round.rpk",
-   "versionCode": 21,
+   "version": "1.0.19",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.19_code22-round.rpk",
+   "versionCode": 22,
    "updatelogs": [
+    {
+     "version": "1.0.19",
+     "content": "修复 H 场景剧情内不显示 CG 的问题，导入后剧情内可正常显示 CG"
+    },
     {
      "version": "1.0.18",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -203,10 +227,14 @@
    ]
   },
   "xmws5": {
-   "version": "1.0.18",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.18_code21-round.rpk",
-   "versionCode": 21,
+   "version": "1.0.19",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.19_code22-round.rpk",
+   "versionCode": 22,
    "updatelogs": [
+    {
+     "version": "1.0.19",
+     "content": "修复 H 场景剧情内不显示 CG 的问题，导入后剧情内可正常显示 CG"
+    },
     {
      "version": "1.0.18",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -230,10 +258,14 @@
    ]
   },
   "xmws541": {
-   "version": "1.0.18",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.18_code21-round.rpk",
-   "versionCode": 21,
+   "version": "1.0.19",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.19_code22-round.rpk",
+   "versionCode": 22,
    "updatelogs": [
+    {
+     "version": "1.0.19",
+     "content": "修复 H 场景剧情内不显示 CG 的问题，导入后剧情内可正常显示 CG"
+    },
     {
      "version": "1.0.18",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -257,10 +289,14 @@
    ]
   },
   "xmb9": {
-   "version": "1.0.18",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.18_code21-capsule.rpk",
-   "versionCode": 21,
+   "version": "1.0.19",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.19_code22-capsule.rpk",
+   "versionCode": 22,
    "updatelogs": [
+    {
+     "version": "1.0.19",
+     "content": "修复 H 场景剧情内不显示 CG 的问题，导入后剧情内可正常显示 CG"
+    },
     {
      "version": "1.0.18",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -284,10 +320,14 @@
    ]
   },
   "xmb10": {
-   "version": "1.0.18",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.18_code21-capsule.rpk",
-   "versionCode": 21,
+   "version": "1.0.19",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.19_code22-capsule.rpk",
+   "versionCode": 22,
    "updatelogs": [
+    {
+     "version": "1.0.19",
+     "content": "修复 H 场景剧情内不显示 CG 的问题，导入后剧情内可正常显示 CG"
+    },
     {
      "version": "1.0.18",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -311,10 +351,14 @@
    ]
   },
   "xmb10nfc": {
-   "version": "1.0.18",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.18_code21-capsule.rpk",
-   "versionCode": 21,
+   "version": "1.0.19",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.19_code22-capsule.rpk",
+   "versionCode": 22,
    "updatelogs": [
+    {
+     "version": "1.0.19",
+     "content": "修复 H 场景剧情内不显示 CG 的问题，导入后剧情内可正常显示 CG"
+    },
     {
      "version": "1.0.18",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -338,10 +382,14 @@
    ]
   },
   "xmb11": {
-   "version": "1.0.18",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.18_code21-capsule.rpk",
-   "versionCode": 21,
+   "version": "1.0.19",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.19_code22-capsule.rpk",
+   "versionCode": 22,
    "updatelogs": [
+    {
+     "version": "1.0.19",
+     "content": "修复 H 场景剧情内不显示 CG 的问题，导入后剧情内可正常显示 CG"
+    },
     {
      "version": "1.0.18",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -365,10 +413,14 @@
    ]
   },
   "xmb11nfc": {
-   "version": "1.0.18",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.18_code21-capsule.rpk",
-   "versionCode": 21,
+   "version": "1.0.19",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.19_code22-capsule.rpk",
+   "versionCode": 22,
    "updatelogs": [
+    {
+     "version": "1.0.19",
+     "content": "修复 H 场景剧情内不显示 CG 的问题，导入后剧情内可正常显示 CG"
+    },
     {
      "version": "1.0.18",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -392,10 +444,14 @@
    ]
   },
   "xmrw5": {
-   "version": "1.0.18",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.18_code21-rw6.rpk",
-   "versionCode": 21,
+   "version": "1.0.19",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.19_code22-rw6.rpk",
+   "versionCode": 22,
    "updatelogs": [
+    {
+     "version": "1.0.19",
+     "content": "修复 H 场景剧情内不显示 CG 的问题，导入后剧情内可正常显示 CG"
+    },
     {
      "version": "1.0.18",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -419,10 +475,14 @@
    ]
   },
   "xmrw5xring": {
-   "version": "1.0.18",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.18_code21-rw6.rpk",
-   "versionCode": 21,
+   "version": "1.0.19",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.19_code22-rw6.rpk",
+   "versionCode": 22,
    "updatelogs": [
+    {
+     "version": "1.0.19",
+     "content": "修复 H 场景剧情内不显示 CG 的问题，导入后剧情内可正常显示 CG"
+    },
     {
      "version": "1.0.18",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
@@ -446,10 +506,14 @@
    ]
   },
   "xmrw6": {
-   "version": "1.0.18",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.18_code21-rw6.rpk",
-   "versionCode": 21,
+   "version": "1.0.19",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.19_code22-rw6.rpk",
+   "versionCode": 22,
    "updatelogs": [
+    {
+     "version": "1.0.19",
+     "content": "修复 H 场景剧情内不显示 CG 的问题，导入后剧情内可正常显示 CG"
+    },
     {
      "version": "1.0.18",
      "content": "修复新装/未存设置时剧情文字不显示的问题"
