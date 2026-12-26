@@ -41,10 +41,14 @@
  ],
  "downloads": {
   "xmb9p": {
-   "version": "1.0.19",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.19_code22-band.rpk",
-   "versionCode": 22,
+   "version": "1.0.20",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.20_code23-band.rpk",
+   "versionCode": 23,
    "updatelogs": [
+    {
+     "version": "1.0.20",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.0.19",
      "content": "修复 H 场景剧情内不显示 CG 的问题，导入后剧情内可正常显示 CG"
@@ -72,10 +76,14 @@
    ]
   },
   "xmb10p": {
-   "version": "1.0.19",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.19_code22-band.rpk",
-   "versionCode": 22,
+   "version": "1.0.20",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.20_code23-band.rpk",
+   "versionCode": 23,
    "updatelogs": [
+    {
+     "version": "1.0.20",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.0.19",
      "content": "修复 H 场景剧情内不显示 CG 的问题，导入后剧情内可正常显示 CG"
@@ -103,10 +111,14 @@
    ]
   },
   "xmws3": {
-   "version": "1.0.19",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.19_code22-round.rpk",
-   "versionCode": 22,
+   "version": "1.0.20",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.20_code23-round.rpk",
+   "versionCode": 23,
    "updatelogs": [
+    {
+     "version": "1.0.20",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.0.19",
      "content": "修复 H 场景剧情内不显示 CG 的问题，导入后剧情内可正常显示 CG"
@@ -134,10 +146,14 @@
    ]
   },
   "xmws4": {
-   "version": "1.0.19",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.19_code22-round.rpk",
-   "versionCode": 22,
+   "version": "1.0.20",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.20_code23-round.rpk",
+   "versionCode": 23,
    "updatelogs": [
+    {
+     "version": "1.0.20",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.0.19",
      "content": "修复 H 场景剧情内不显示 CG 的问题，导入后剧情内可正常显示 CG"
@@ -165,10 +181,14 @@
    ]
   },
   "xmws4xring": {
-   "version": "1.0.19",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.19_code22-round.rpk",
-   "versionCode": 22,
+   "version": "1.0.20",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.20_code23-round.rpk",
+   "versionCode": 23,
    "updatelogs": [
+    {
+     "version": "1.0.20",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.0.19",
      "content": "修复 H 场景剧情内不显示 CG 的问题，导入后剧情内可正常显示 CG"
@@ -196,10 +216,14 @@
    ]
   },
   "xmws441": {
-   "version": "1.0.19",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.19_code22-round.rpk",
-   "versionCode": 22,
+   "version": "1.0.20",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.20_code23-round.rpk",
+   "versionCode": 23,
    "updatelogs": [
+    {
+     "version": "1.0.20",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.0.19",
      "content": "修复 H 场景剧情内不显示 CG 的问题，导入后剧情内可正常显示 CG"
@@ -227,10 +251,14 @@
    ]
   },
   "xmws5": {
-   "version": "1.0.19",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.19_code22-round.rpk",
-   "versionCode": 22,
+   "version": "1.0.20",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.20_code23-round.rpk",
+   "versionCode": 23,
    "updatelogs": [
+    {
+     "version": "1.0.20",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.0.19",
      "content": "修复 H 场景剧情内不显示 CG 的问题，导入后剧情内可正常显示 CG"
@@ -258,10 +286,14 @@
    ]
   },
   "xmws541": {
-   "version": "1.0.19",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.19_code22-round.rpk",
-   "versionCode": 22,
+   "version": "1.0.20",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.20_code23-round.rpk",
+   "versionCode": 23,
    "updatelogs": [
+    {
+     "version": "1.0.20",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.0.19",
      "content": "修复 H 场景剧情内不显示 CG 的问题，导入后剧情内可正常显示 CG"
@@ -289,10 +321,14 @@
    ]
   },
   "xmb9": {
-   "version": "1.0.19",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.19_code22-capsule.rpk",
-   "versionCode": 22,
+   "version": "1.0.20",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.20_code23-capsule.rpk",
+   "versionCode": 23,
    "updatelogs": [
+    {
+     "version": "1.0.20",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.0.19",
      "content": "修复 H 场景剧情内不显示 CG 的问题，导入后剧情内可正常显示 CG"
@@ -320,10 +356,14 @@
    ]
   },
   "xmb10": {
-   "version": "1.0.19",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.19_code22-capsule.rpk",
-   "versionCode": 22,
+   "version": "1.0.20",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.20_code23-capsule.rpk",
+   "versionCode": 23,
    "updatelogs": [
+    {
+     "version": "1.0.20",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.0.19",
      "content": "修复 H 场景剧情内不显示 CG 的问题，导入后剧情内可正常显示 CG"
@@ -351,10 +391,14 @@
    ]
   },
   "xmb10nfc": {
-   "version": "1.0.19",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.19_code22-capsule.rpk",
-   "versionCode": 22,
+   "version": "1.0.20",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.20_code23-capsule.rpk",
+   "versionCode": 23,
    "updatelogs": [
+    {
+     "version": "1.0.20",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.0.19",
      "content": "修复 H 场景剧情内不显示 CG 的问题，导入后剧情内可正常显示 CG"
@@ -382,10 +426,14 @@
    ]
   },
   "xmb11": {
-   "version": "1.0.19",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.19_code22-capsule.rpk",
-   "versionCode": 22,
+   "version": "1.0.20",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.20_code23-capsule.rpk",
+   "versionCode": 23,
    "updatelogs": [
+    {
+     "version": "1.0.20",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.0.19",
      "content": "修复 H 场景剧情内不显示 CG 的问题，导入后剧情内可正常显示 CG"
@@ -413,10 +461,14 @@
    ]
   },
   "xmb11nfc": {
-   "version": "1.0.19",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.19_code22-capsule.rpk",
-   "versionCode": 22,
+   "version": "1.0.20",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.20_code23-capsule.rpk",
+   "versionCode": 23,
    "updatelogs": [
+    {
+     "version": "1.0.20",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.0.19",
      "content": "修复 H 场景剧情内不显示 CG 的问题，导入后剧情内可正常显示 CG"
@@ -444,10 +496,14 @@
    ]
   },
   "xmrw5": {
-   "version": "1.0.19",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.19_code22-rw6.rpk",
-   "versionCode": 22,
+   "version": "1.0.20",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.20_code23-rw6.rpk",
+   "versionCode": 23,
    "updatelogs": [
+    {
+     "version": "1.0.20",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.0.19",
      "content": "修复 H 场景剧情内不显示 CG 的问题，导入后剧情内可正常显示 CG"
@@ -475,10 +531,14 @@
    ]
   },
   "xmrw5xring": {
-   "version": "1.0.19",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.19_code22-rw6.rpk",
-   "versionCode": 22,
+   "version": "1.0.20",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.20_code23-rw6.rpk",
+   "versionCode": 23,
    "updatelogs": [
+    {
+     "version": "1.0.20",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.0.19",
      "content": "修复 H 场景剧情内不显示 CG 的问题，导入后剧情内可正常显示 CG"
@@ -506,10 +566,14 @@
    ]
   },
   "xmrw6": {
-   "version": "1.0.19",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.19_code22-rw6.rpk",
-   "versionCode": 22,
+   "version": "1.0.20",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.20_code23-rw6.rpk",
+   "versionCode": 23,
    "updatelogs": [
+    {
+     "version": "1.0.20",
+     "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
+    },
     {
      "version": "1.0.19",
      "content": "修复 H 场景剧情内不显示 CG 的问题，导入后剧情内可正常显示 CG"
