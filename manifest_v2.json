@@ -41,10 +41,14 @@
  ],
  "downloads": {
   "xmb9p": {
-   "version": "1.0.20",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.20_code23-band.rpk",
-   "versionCode": 23,
+   "version": "1.0.21",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.21_code24-band.rpk",
+   "versionCode": 24,
    "updatelogs": [
+    {
+     "version": "1.0.21",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
+    },
     {
      "version": "1.0.20",
      "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
@@ -76,10 +80,14 @@
    ]
   },
   "xmb10p": {
-   "version": "1.0.20",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.20_code23-band.rpk",
-   "versionCode": 23,
+   "version": "1.0.21",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.21_code24-band.rpk",
+   "versionCode": 24,
    "updatelogs": [
+    {
+     "version": "1.0.21",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
+    },
     {
      "version": "1.0.20",
      "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
@@ -111,10 +119,14 @@
    ]
   },
   "xmws3": {
-   "version": "1.0.20",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.20_code23-round.rpk",
-   "versionCode": 23,
+   "version": "1.0.21",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.21_code24-round.rpk",
+   "versionCode": 24,
    "updatelogs": [
+    {
+     "version": "1.0.21",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
+    },
     {
      "version": "1.0.20",
      "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
@@ -146,10 +158,14 @@
    ]
   },
   "xmws4": {
-   "version": "1.0.20",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.20_code23-round.rpk",
-   "versionCode": 23,
+   "version": "1.0.21",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.21_code24-round.rpk",
+   "versionCode": 24,
    "updatelogs": [
+    {
+     "version": "1.0.21",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
+    },
     {
      "version": "1.0.20",
      "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
@@ -181,10 +197,14 @@
    ]
   },
   "xmws4xring": {
-   "version": "1.0.20",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.20_code23-round.rpk",
-   "versionCode": 23,
+   "version": "1.0.21",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.21_code24-round.rpk",
+   "versionCode": 24,
    "updatelogs": [
+    {
+     "version": "1.0.21",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
+    },
     {
      "version": "1.0.20",
      "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
@@ -216,10 +236,14 @@
    ]
   },
   "xmws441": {
-   "version": "1.0.20",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.20_code23-round.rpk",
-   "versionCode": 23,
+   "version": "1.0.21",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.21_code24-round.rpk",
+   "versionCode": 24,
    "updatelogs": [
+    {
+     "version": "1.0.21",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
+    },
     {
      "version": "1.0.20",
      "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
@@ -251,10 +275,14 @@
    ]
   },
   "xmws5": {
-   "version": "1.0.20",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.20_code23-round.rpk",
-   "versionCode": 23,
+   "version": "1.0.21",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.21_code24-round.rpk",
+   "versionCode": 24,
    "updatelogs": [
+    {
+     "version": "1.0.21",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
+    },
     {
      "version": "1.0.20",
      "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
@@ -286,10 +314,14 @@
    ]
   },
   "xmws541": {
-   "version": "1.0.20",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.20_code23-round.rpk",
-   "versionCode": 23,
+   "version": "1.0.21",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.21_code24-round.rpk",
+   "versionCode": 24,
    "updatelogs": [
+    {
+     "version": "1.0.21",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
+    },
     {
      "version": "1.0.20",
      "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
@@ -321,10 +353,14 @@
    ]
   },
   "xmb9": {
-   "version": "1.0.20",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.20_code23-capsule.rpk",
-   "versionCode": 23,
+   "version": "1.0.21",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.21_code24-capsule.rpk",
+   "versionCode": 24,
    "updatelogs": [
+    {
+     "version": "1.0.21",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
+    },
     {
      "version": "1.0.20",
      "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
@@ -356,10 +392,14 @@
    ]
   },
   "xmb10": {
-   "version": "1.0.20",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.20_code23-capsule.rpk",
-   "versionCode": 23,
+   "version": "1.0.21",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.21_code24-capsule.rpk",
+   "versionCode": 24,
    "updatelogs": [
+    {
+     "version": "1.0.21",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
+    },
     {
      "version": "1.0.20",
      "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
@@ -391,10 +431,14 @@
    ]
   },
   "xmb10nfc": {
-   "version": "1.0.20",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.20_code23-capsule.rpk",
-   "versionCode": 23,
+   "version": "1.0.21",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.21_code24-capsule.rpk",
+   "versionCode": 24,
    "updatelogs": [
+    {
+     "version": "1.0.21",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
+    },
     {
      "version": "1.0.20",
      "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
@@ -426,10 +470,14 @@
    ]
   },
   "xmb11": {
-   "version": "1.0.20",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.20_code23-capsule.rpk",
-   "versionCode": 23,
+   "version": "1.0.21",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.21_code24-capsule.rpk",
+   "versionCode": 24,
    "updatelogs": [
+    {
+     "version": "1.0.21",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
+    },
     {
      "version": "1.0.20",
      "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
@@ -461,10 +509,14 @@
    ]
   },
   "xmb11nfc": {
-   "version": "1.0.20",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.20_code23-capsule.rpk",
-   "versionCode": 23,
+   "version": "1.0.21",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.21_code24-capsule.rpk",
+   "versionCode": 24,
    "updatelogs": [
+    {
+     "version": "1.0.21",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
+    },
     {
      "version": "1.0.20",
      "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
@@ -496,10 +548,14 @@
    ]
   },
   "xmrw5": {
-   "version": "1.0.20",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.20_code23-rw6.rpk",
-   "versionCode": 23,
+   "version": "1.0.21",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.21_code24-rw6.rpk",
+   "versionCode": 24,
    "updatelogs": [
+    {
+     "version": "1.0.21",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
+    },
     {
      "version": "1.0.20",
      "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
@@ -531,10 +587,14 @@
    ]
   },
   "xmrw5xring": {
-   "version": "1.0.20",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.20_code23-rw6.rpk",
-   "versionCode": 23,
+   "version": "1.0.21",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.21_code24-rw6.rpk",
+   "versionCode": 24,
    "updatelogs": [
+    {
+     "version": "1.0.21",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
+    },
     {
      "version": "1.0.20",
      "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
@@ -566,10 +626,14 @@
    ]
   },
   "xmrw6": {
-   "version": "1.0.20",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.20_code23-rw6.rpk",
-   "versionCode": 23,
+   "version": "1.0.21",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.21_code24-rw6.rpk",
+   "versionCode": 24,
    "updatelogs": [
+    {
+     "version": "1.0.21",
+     "content": "新增云存档：配合导入器插件或 CGImporter 备份/恢复存档；优化云存档不卡"
+    },
     {
      "version": "1.0.20",
      "content": "修复胶囊屏存档/读档退不出的问题，修复各界面列表滑动与右滑返回"
