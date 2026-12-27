@@ -41,10 +41,14 @@
  ],
  "downloads": {
   "xmb9p": {
-   "version": "1.0.23",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.23_code26-band.rpk",
-   "versionCode": 26,
+   "version": "1.0.24",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.24_code27-band.rpk",
+   "versionCode": 27,
    "updatelogs": [
+    {
+     "version": "1.0.24",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.23",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -88,10 +92,14 @@
    ]
   },
   "xmb10p": {
-   "version": "1.0.23",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.23_code26-band.rpk",
-   "versionCode": 26,
+   "version": "1.0.24",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.24_code27-band.rpk",
+   "versionCode": 27,
    "updatelogs": [
+    {
+     "version": "1.0.24",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.23",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -135,10 +143,14 @@
    ]
   },
   "xmws3": {
-   "version": "1.0.23",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.23_code26-round.rpk",
-   "versionCode": 26,
+   "version": "1.0.24",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.24_code27-round.rpk",
+   "versionCode": 27,
    "updatelogs": [
+    {
+     "version": "1.0.24",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.23",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -182,10 +194,14 @@
    ]
   },
   "xmws4": {
-   "version": "1.0.23",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.23_code26-round.rpk",
-   "versionCode": 26,
+   "version": "1.0.24",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.24_code27-round.rpk",
+   "versionCode": 27,
    "updatelogs": [
+    {
+     "version": "1.0.24",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.23",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -229,10 +245,14 @@
    ]
   },
   "xmws4xring": {
-   "version": "1.0.23",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.23_code26-round.rpk",
-   "versionCode": 26,
+   "version": "1.0.24",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.24_code27-round.rpk",
+   "versionCode": 27,
    "updatelogs": [
+    {
+     "version": "1.0.24",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.23",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -276,10 +296,14 @@
    ]
   },
   "xmws441": {
-   "version": "1.0.23",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.23_code26-round.rpk",
-   "versionCode": 26,
+   "version": "1.0.24",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.24_code27-round.rpk",
+   "versionCode": 27,
    "updatelogs": [
+    {
+     "version": "1.0.24",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.23",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -323,10 +347,14 @@
    ]
   },
   "xmws5": {
-   "version": "1.0.23",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.23_code26-round.rpk",
-   "versionCode": 26,
+   "version": "1.0.24",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.24_code27-round.rpk",
+   "versionCode": 27,
    "updatelogs": [
+    {
+     "version": "1.0.24",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.23",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -370,10 +398,14 @@
    ]
   },
   "xmws541": {
-   "version": "1.0.23",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.23_code26-round.rpk",
-   "versionCode": 26,
+   "version": "1.0.24",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.24_code27-round.rpk",
+   "versionCode": 27,
    "updatelogs": [
+    {
+     "version": "1.0.24",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.23",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -417,10 +449,14 @@
    ]
   },
   "xmb9": {
-   "version": "1.0.23",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.23_code26-capsule.rpk",
-   "versionCode": 26,
+   "version": "1.0.24",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.24_code27-capsule.rpk",
+   "versionCode": 27,
    "updatelogs": [
+    {
+     "version": "1.0.24",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.23",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -464,10 +500,14 @@
    ]
   },
   "xmb10": {
-   "version": "1.0.23",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.23_code26-capsule.rpk",
-   "versionCode": 26,
+   "version": "1.0.24",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.24_code27-capsule.rpk",
+   "versionCode": 27,
    "updatelogs": [
+    {
+     "version": "1.0.24",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.23",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -511,10 +551,14 @@
    ]
   },
   "xmb10nfc": {
-   "version": "1.0.23",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.23_code26-capsule.rpk",
-   "versionCode": 26,
+   "version": "1.0.24",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.24_code27-capsule.rpk",
+   "versionCode": 27,
    "updatelogs": [
+    {
+     "version": "1.0.24",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.23",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -558,10 +602,14 @@
    ]
   },
   "xmb11": {
-   "version": "1.0.23",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.23_code26-capsule.rpk",
-   "versionCode": 26,
+   "version": "1.0.24",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.24_code27-capsule.rpk",
+   "versionCode": 27,
    "updatelogs": [
+    {
+     "version": "1.0.24",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.23",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -605,10 +653,14 @@
    ]
   },
   "xmb11nfc": {
-   "version": "1.0.23",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.23_code26-capsule.rpk",
-   "versionCode": 26,
+   "version": "1.0.24",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.24_code27-capsule.rpk",
+   "versionCode": 27,
    "updatelogs": [
+    {
+     "version": "1.0.24",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.23",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -652,10 +704,14 @@
    ]
   },
   "xmrw5": {
-   "version": "1.0.23",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.23_code26-rw6.rpk",
-   "versionCode": 26,
+   "version": "1.0.24",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.24_code27-rw6.rpk",
+   "versionCode": 27,
    "updatelogs": [
+    {
+     "version": "1.0.24",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.23",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -699,10 +755,14 @@
    ]
   },
   "xmrw5xring": {
-   "version": "1.0.23",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.23_code26-rw6.rpk",
-   "versionCode": 26,
+   "version": "1.0.24",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.24_code27-rw6.rpk",
+   "versionCode": 27,
    "updatelogs": [
+    {
+     "version": "1.0.24",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.23",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
@@ -746,10 +806,14 @@
    ]
   },
   "xmrw6": {
-   "version": "1.0.23",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.23_code26-rw6.rpk",
-   "versionCode": 26,
+   "version": "1.0.24",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.24_code27-rw6.rpk",
+   "versionCode": 27,
    "updatelogs": [
+    {
+     "version": "1.0.24",
+     "content": "修复上一版更新后无法打开的问题"
+    },
     {
      "version": "1.0.23",
      "content": "修复手机发起同步时手环不自动跳转导入 CG 页的问题，导入 CG / 云存档连接更稳定"
