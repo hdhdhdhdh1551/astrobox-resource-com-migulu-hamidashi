@@ -449,10 +449,14 @@
    ]
   },
   "xmb9": {
-   "version": "1.0.24",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.24_code27-capsule.rpk",
-   "versionCode": 27,
+   "version": "1.0.26",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.26_code29-capsule.rpk",
+   "versionCode": 29,
    "updatelogs": [
+    {
+     "version": "1.0.26",
+     "content": "胶囊屏导入页加返回，每页加返回键，修复导入器打开关不上"
+    },
     {
      "version": "1.0.24",
      "content": "修复上一版更新后无法打开的问题"
@@ -500,10 +504,14 @@
    ]
   },
   "xmb10": {
-   "version": "1.0.24",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.24_code27-capsule.rpk",
-   "versionCode": 27,
+   "version": "1.0.26",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.26_code29-capsule.rpk",
+   "versionCode": 29,
    "updatelogs": [
+    {
+     "version": "1.0.26",
+     "content": "胶囊屏导入页加返回，每页加返回键，修复导入器打开关不上"
+    },
     {
      "version": "1.0.24",
      "content": "修复上一版更新后无法打开的问题"
@@ -551,10 +559,14 @@
    ]
   },
   "xmb10nfc": {
-   "version": "1.0.24",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.24_code27-capsule.rpk",
-   "versionCode": 27,
+   "version": "1.0.26",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.26_code29-capsule.rpk",
+   "versionCode": 29,
    "updatelogs": [
+    {
+     "version": "1.0.26",
+     "content": "胶囊屏导入页加返回，每页加返回键，修复导入器打开关不上"
+    },
     {
      "version": "1.0.24",
      "content": "修复上一版更新后无法打开的问题"
@@ -602,10 +614,14 @@
    ]
   },
   "xmb11": {
-   "version": "1.0.24",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.24_code27-capsule.rpk",
-   "versionCode": 27,
+   "version": "1.0.26",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.26_code29-capsule.rpk",
+   "versionCode": 29,
    "updatelogs": [
+    {
+     "version": "1.0.26",
+     "content": "胶囊屏导入页加返回，每页加返回键，修复导入器打开关不上"
+    },
     {
      "version": "1.0.24",
      "content": "修复上一版更新后无法打开的问题"
@@ -653,10 +669,14 @@
    ]
   },
   "xmb11nfc": {
-   "version": "1.0.24",
-   "file_name": "downloads/com.migulu.hamidashi.release.1.0.24_code27-capsule.rpk",
-   "versionCode": 27,
+   "version": "1.0.26",
+   "file_name": "downloads/com.migulu.hamidashi.release.1.0.26_code29-capsule.rpk",
+   "versionCode": 29,
    "updatelogs": [
+    {
+     "version": "1.0.26",
+     "content": "胶囊屏导入页加返回，每页加返回键，修复导入器打开关不上"
+    },
     {
      "version": "1.0.24",
      "content": "修复上一版更新后无法打开的问题"
